@@ -16,7 +16,6 @@ built to push from behind, never to take the helm.
 | | |
 |---|---|
 | **[Wake](https://github.com/jeongph/wake)** | Trace the wake of your Claude Code sessions — browse past conversations beautifully, then resume or fork them right from where they ended. |
-| **[clauncher](https://github.com/jeongph/clauncher)** | Set your course before you sail — a tiny launcher that starts the Claude CLI with your saved model, permission, and effort presets. |
 
 More instruments are on the way.
 
