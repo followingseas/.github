@@ -2,6 +2,8 @@
 
 # Followingseas
 
+**English** · [한국어](https://github.com/followingseas/.github/blob/main/profile/README.ko.md) · [日本語](https://github.com/followingseas/.github/blob/main/profile/README.ja.md) · [中文](https://github.com/followingseas/.github/blob/main/profile/README.zh-CN.md)
+
 **Fair winds and following seas for your AI voyages.**
 
 Open-source tools for developers working with AI coding agents —<br/>
