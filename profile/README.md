@@ -24,7 +24,3 @@ More instruments are on the way.
 Sailors bless each other's journeys with *"fair winds and following seas"* — winds at your back, and waves that push you forward.
 
 Working with an AI coding agent is a voyage: the agent does the sailing, and you chart the course. Our tools don't take the helm. They are the following seas — the quiet push from behind that makes every voyage smoother.
-
-<div align="center">
-<sub>당신의 AI 항해에 순풍과 순류가 함께하기를.</sub>
-</div>
