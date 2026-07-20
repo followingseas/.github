@@ -1,0 +1,31 @@
+<div align="center">
+
+# Followingseas
+
+**Fair winds and following seas for your AI voyages.**
+
+Open-source tools for developers working with AI coding agents —<br/>
+built to push from behind, never to take the helm.
+
+</div>
+
+---
+
+## Instruments
+
+| | |
+|---|---|
+| **[Wake](https://github.com/jeongph/wake)** | Trace the wake of your Claude Code sessions — browse past conversations beautifully, then resume or fork them right from where they ended. |
+| **[clauncher](https://github.com/jeongph/clauncher)** | Set your course before you sail — a tiny launcher that starts the Claude CLI with your saved model, permission, and effort presets. |
+
+More instruments are on the way.
+
+## Why "Followingseas"?
+
+Sailors bless each other's journeys with *"fair winds and following seas"* — winds at your back, and waves that push you forward.
+
+Working with an AI coding agent is a voyage: the agent does the sailing, and you chart the course. Our tools don't take the helm. They are the following seas — the quiet push from behind that makes every voyage smoother.
+
+<div align="center">
+<sub>당신의 AI 항해에 순풍과 순류가 함께하기를.</sub>
+</div>
