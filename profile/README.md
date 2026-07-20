@@ -15,7 +15,7 @@ built to push from behind, never to take the helm.
 
 | | |
 |---|---|
-| **[Wake](https://github.com/jeongph/wake)** | Trace the wake of your Claude Code sessions — browse past conversations beautifully, then resume or fork them right from where they ended. |
+| **[Wake](https://github.com/followingseas/wake)** | Trace the wake of your Claude Code sessions — browse past conversations beautifully, then resume or fork them right from where they ended. |
 
 More instruments are on the way.
 
