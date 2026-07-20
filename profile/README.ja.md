@@ -17,7 +17,9 @@ AI コーディングエージェントと働く開発者のためのオープ�
 
 | | |
 |---|---|
+| **[Pilot](https://github.com/followingseas/pilot)** | rutter ランタイム — チームの規約と知識を、どのプロジェクトディレクトリからでも CLI と MCP で AI コーディングエージェントに提供します。 |
 | **[Wake](https://github.com/followingseas/wake)** | Claude Code セッションが残した航跡をたどる — 過去の会話を読みやすく閲覧し、終わった地点からそのまま再開・分岐(fork)できます。 |
+| **[rutter](https://github.com/followingseas/rutter)** | 私たちの航海指針書 — 組織共通の規約(conventions)と海図(charts)を収め、Pilot が読むリファレンス rutter インスタンスです。 |
 
 さらに多くのツールを準備中です。
 
