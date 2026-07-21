@@ -1,0 +1,45 @@
+name: commitlint
+
+# 조직 공통 커밋 메시지 검사.
+# - workflow_call: 각 저장소의 caller 워크플로우가 재사용한다
+# - push/pull_request: 이 저장소(.github) 자체 검사
+on:
+  workflow_call:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  commitlint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/checkout@v4
+        with:
+          repository: followingseas/.github
+          path: .org-shared
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: commitlint 실행
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+          PUSH_BEFORE: ${{ github.event.before }}
+        run: |
+          npm install --no-save @commitlint/cli @commitlint/config-conventional
+          # 저장소 자체 설정이 있으면 우선, 없으면 조직 공통 설정
+          if [ -f commitlint.config.mjs ]; then CFG=commitlint.config.mjs; else CFG=.org-shared/commitlint.config.mjs; fi
+          echo "설정: $CFG"
+          if [ -n "$PR_BASE" ]; then
+            npx commitlint --config "$CFG" --from "$PR_BASE" --to "$PR_HEAD" --verbose
+          elif [ -n "$PUSH_BEFORE" ] && [ "$PUSH_BEFORE" != "0000000000000000000000000000000000000000" ]; then
+            npx commitlint --config "$CFG" --from "$PUSH_BEFORE" --to "$GITHUB_SHA" --verbose
+          else
+            npx commitlint --config "$CFG" --last --verbose
+          fi
