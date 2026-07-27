@@ -22,4 +22,5 @@ AI 코딩 에이전트와 함께 일하는 개발자를 위한 오픈소스 도�
 |---|---|
 | [Pilot](https://github.com/followingseas/pilot) | rutter 런타임 — 팀의 규약과 지식을 CLI와 MCP로 AI 에이전트에 제공 |
 | [Wake](https://github.com/followingseas/wake) | Claude Code 세션 항적 뷰어 — 열람·이어가기·fork |
+| [Tiller](https://github.com/followingseas/tiller) | claude CLI 런처 — 저장한 model·mode·effort 를 얹어 실행 |
 | [Rutter](https://github.com/followingseas/rutter) | 조직 공용 지침서이자 Pilot의 레퍼런스 rutter 인스턴스 |
