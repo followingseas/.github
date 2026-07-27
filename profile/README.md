@@ -19,6 +19,7 @@ built to push from behind, never to take the helm.
 |---|---|
 | **[Pilot](https://github.com/followingseas/pilot)** | The rutter runtime — serves your team's conventions and knowledge to AI coding agents, from any project directory, via CLI and MCP. |
 | **[Wake](https://github.com/followingseas/wake)** | Trace the wake of your Claude Code sessions — browse past conversations beautifully, then resume or fork them right from where they ended. |
+| **[Tiller](https://github.com/followingseas/tiller)** | A thin launcher that steers the `claude` CLI — save your model, permission mode, and effort once, and every launch carries them. |
 | **[Rutter](https://github.com/followingseas/rutter)** | Our own sailing directions — the shared conventions and charts of this organization, and the reference rutter instance that Pilot reads. |
 
 More instruments are on the way.

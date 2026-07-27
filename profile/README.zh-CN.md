@@ -19,6 +19,7 @@
 |---|---|
 | **[Pilot](https://github.com/followingseas/pilot)** | rutter 运行时 — 在任意项目目录，通过 CLI 与 MCP 将团队的规约与知识提供给 AI 编程智能体。 |
 | **[Wake](https://github.com/followingseas/wake)** | 追寻 Claude Code 会话留下的航迹 — 舒适地浏览过去的对话，并从结束之处继续或分叉(fork)。 |
+| **[Tiller](https://github.com/followingseas/tiller)** | 为 `claude` CLI 掌舵的轻量启动器 — 只需保存一次 model、permission mode 与 effort，每次启动都会自动附带。 |
 | **[Rutter](https://github.com/followingseas/rutter)** | 我们自己的航海指南 — 收录本组织的共用规约(conventions)与海图(charts)，也是 Pilot 读取的参考 rutter 实例。 |
 
 更多工具正在路上。
