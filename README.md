@@ -13,7 +13,7 @@ AI 코딩 에이전트와 함께 일하는 개발자를 위한 오픈소스 도�
 
 | 문서 | 용도 |
 |------|------|
-| [`profile/README.md`](profile/README.md) | 조직 프로필 페이지에 표시되는 대문 (영어·한국어·일본어·중국어) |
+| [`profile/README.md`](profile/README.md) | 조직 프로필 페이지에 표시되는 대문. 기본은 한국어이며 [영어](profile/README.en.md)·[일본어](profile/README.ja.md)·[중국어](profile/README.zh-CN.md) 번역을 함께 둡니다 |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | 조직 공통 기여 안내 — 개별 저장소에 별도 안내가 없을 때의 기본값 |
 
 ## Instruments
@@ -23,4 +23,6 @@ AI 코딩 에이전트와 함께 일하는 개발자를 위한 오픈소스 도�
 | [Pilot](https://github.com/followingseas/pilot) | rutter 런타임 — 팀의 규약과 지식을 CLI와 MCP로 AI 에이전트에 제공 |
 | [Wake](https://github.com/followingseas/wake) | Claude Code 세션 항적 뷰어 — 열람·이어가기·fork |
 | [Tiller](https://github.com/followingseas/tiller) | claude CLI 런처 — 저장한 model·mode·effort 를 얹어 실행 |
+| [Rigging](https://github.com/followingseas/rigging) | 에이전트 하네스 구성(rig)을 공개·탐색·팔로우하는 커뮤니티 |
+| [Daymark](https://github.com/followingseas/daymark) | 소프트웨어 용어 사전 — 사람과 AI 에이전트가 같은 어휘를 쓰도록 |
 | [Rutter](https://github.com/followingseas/rutter) | 조직 공용 지침서이자 Pilot의 레퍼런스 rutter 인스턴스 |
